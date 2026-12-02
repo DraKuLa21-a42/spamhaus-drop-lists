@@ -18,7 +18,9 @@
 /ip firewall address-list add list=spamhaus_v4 address=101.99.88.0/21
 /ip firewall address-list add list=spamhaus_v4 address=102.129.152.0/24
 /ip firewall address-list add list=spamhaus_v4 address=102.134.32.0/19
+/ip firewall address-list add list=spamhaus_v4 address=102.135.10.0/24
 /ip firewall address-list add list=spamhaus_v4 address=102.135.106.0/24
+/ip firewall address-list add list=spamhaus_v4 address=102.135.110.0/24
 /ip firewall address-list add list=spamhaus_v4 address=102.220.112.0/22
 /ip firewall address-list add list=spamhaus_v4 address=102.220.160.0/22
 /ip firewall address-list add list=spamhaus_v4 address=103.1.43.0/24
@@ -171,6 +173,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=112.213.96.0/19
 /ip firewall address-list add list=spamhaus_v4 address=112.90.143.0/24
 /ip firewall address-list add list=spamhaus_v4 address=113.203.208.0/20
+/ip firewall address-list add list=spamhaus_v4 address=113.203.254.0/23
 /ip firewall address-list add list=spamhaus_v4 address=113.212.128.0/19
 /ip firewall address-list add list=spamhaus_v4 address=113.213.128.0/18
 /ip firewall address-list add list=spamhaus_v4 address=114.134.28.0/22
@@ -282,6 +285,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=147.45.47.0/24
 /ip firewall address-list add list=spamhaus_v4 address=147.7.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=147.78.224.0/22
+/ip firewall address-list add list=spamhaus_v4 address=147.90.107.0/24
 /ip firewall address-list add list=spamhaus_v4 address=147.90.182.0/24
 /ip firewall address-list add list=spamhaus_v4 address=147.90.214.0/24
 /ip firewall address-list add list=spamhaus_v4 address=147.90.219.0/24
@@ -290,14 +294,17 @@
 /ip firewall address-list add list=spamhaus_v4 address=148.185.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=148.248.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=149.18.83.0/24
+/ip firewall address-list add list=spamhaus_v4 address=149.245.192.0/21
 /ip firewall address-list add list=spamhaus_v4 address=150.10.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=150.129.212.0/22
 /ip firewall address-list add list=spamhaus_v4 address=150.22.128.0/17
 /ip firewall address-list add list=spamhaus_v4 address=150.242.120.0/22
 /ip firewall address-list add list=spamhaus_v4 address=150.25.0.0/16
+/ip firewall address-list add list=spamhaus_v4 address=150.251.227.0/24
 /ip firewall address-list add list=spamhaus_v4 address=150.40.98.0/24
 /ip firewall address-list add list=spamhaus_v4 address=151.131.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=151.243.11.0/24
+/ip firewall address-list add list=spamhaus_v4 address=151.247.207.0/24
 /ip firewall address-list add list=spamhaus_v4 address=152.109.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=153.14.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=153.51.160.0/22
@@ -414,6 +421,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=168.206.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=168.227.140.0/22
 /ip firewall address-list add list=spamhaus_v4 address=168.64.0.0/16
+/ip firewall address-list add list=spamhaus_v4 address=168.76.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=168.80.0.0/15
 /ip firewall address-list add list=spamhaus_v4 address=169.129.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=169.136.224.0/19
@@ -497,6 +505,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=185.215.132.0/22
 /ip firewall address-list add list=spamhaus_v4 address=185.215.247.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.218.16.0/24
+/ip firewall address-list add list=spamhaus_v4 address=185.224.2.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.232.45.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.235.167.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.237.104.0/24
@@ -522,6 +531,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=185.66.220.0/22
 /ip firewall address-list add list=spamhaus_v4 address=185.68.152.0/22
 /ip firewall address-list add list=spamhaus_v4 address=185.7.214.0/23
+/ip firewall address-list add list=spamhaus_v4 address=185.81.156.0/22
 /ip firewall address-list add list=spamhaus_v4 address=185.81.68.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.93.89.0/24
 /ip firewall address-list add list=spamhaus_v4 address=186.179.0.0/18
@@ -565,6 +575,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=192.132.100.0/24
 /ip firewall address-list add list=spamhaus_v4 address=192.133.3.0/24
 /ip firewall address-list add list=spamhaus_v4 address=192.139.74.0/24
+/ip firewall address-list add list=spamhaus_v4 address=192.139.78.0/24
 /ip firewall address-list add list=spamhaus_v4 address=192.147.254.0/24
 /ip firewall address-list add list=spamhaus_v4 address=192.150.239.0/24
 /ip firewall address-list add list=spamhaus_v4 address=192.152.194.0/24
@@ -682,6 +693,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=198.136.189.0/24
 /ip firewall address-list add list=spamhaus_v4 address=198.137.160.0/24
 /ip firewall address-list add list=spamhaus_v4 address=198.140.157.0/24
+/ip firewall address-list add list=spamhaus_v4 address=198.140.16.0/21
 /ip firewall address-list add list=spamhaus_v4 address=198.148.212.0/24
 /ip firewall address-list add list=spamhaus_v4 address=198.151.138.0/24
 /ip firewall address-list add list=spamhaus_v4 address=198.151.152.0/22
@@ -817,6 +829,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=199.233.96.0/24
 /ip firewall address-list add list=spamhaus_v4 address=199.241.0.0/21
 /ip firewall address-list add list=spamhaus_v4 address=199.245.138.0/24
+/ip firewall address-list add list=spamhaus_v4 address=199.245.176.0/24
 /ip firewall address-list add list=spamhaus_v4 address=199.246.215.0/24
 /ip firewall address-list add list=spamhaus_v4 address=199.248.32.0/20
 /ip firewall address-list add list=spamhaus_v4 address=199.248.48.0/21
@@ -907,6 +920,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=203.159.90.0/24
 /ip firewall address-list add list=spamhaus_v4 address=203.160.52.0/22
 /ip firewall address-list add list=spamhaus_v4 address=203.171.224.0/20
+/ip firewall address-list add list=spamhaus_v4 address=203.18.156.0/23
 /ip firewall address-list add list=spamhaus_v4 address=203.188.171.0/24
 /ip firewall address-list add list=spamhaus_v4 address=203.189.234.0/23
 /ip firewall address-list add list=spamhaus_v4 address=203.191.64.0/18
@@ -1163,6 +1177,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=209.66.0.0/18
 /ip firewall address-list add list=spamhaus_v4 address=209.66.128.0/19
 /ip firewall address-list add list=spamhaus_v4 address=209.79.220.0/22
+/ip firewall address-list add list=spamhaus_v4 address=209.87.169.0/24
 /ip firewall address-list add list=spamhaus_v4 address=209.95.192.0/19
 /ip firewall address-list add list=spamhaus_v4 address=209.95.64.0/19
 /ip firewall address-list add list=spamhaus_v4 address=209.99.184.0/21
@@ -1270,6 +1285,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=42.128.0.0/12
 /ip firewall address-list add list=spamhaus_v4 address=42.160.0.0/12
 /ip firewall address-list add list=spamhaus_v4 address=42.208.0.0/12
+/ip firewall address-list add list=spamhaus_v4 address=43.226.17.0/24
 /ip firewall address-list add list=spamhaus_v4 address=43.228.156.0/22
 /ip firewall address-list add list=spamhaus_v4 address=43.229.240.0/21
 /ip firewall address-list add list=spamhaus_v4 address=43.229.52.0/22
@@ -1279,6 +1295,9 @@
 /ip firewall address-list add list=spamhaus_v4 address=43.240.12.0/22
 /ip firewall address-list add list=spamhaus_v4 address=43.248.40.0/22
 /ip firewall address-list add list=spamhaus_v4 address=43.249.92.0/22
+/ip firewall address-list add list=spamhaus_v4 address=43.254.13.0/24
+/ip firewall address-list add list=spamhaus_v4 address=43.254.15.0/24
+/ip firewall address-list add list=spamhaus_v4 address=45.11.197.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.11.76.0/22
 /ip firewall address-list add list=spamhaus_v4 address=45.113.4.0/22
 /ip firewall address-list add list=spamhaus_v4 address=45.114.184.0/22
@@ -1294,6 +1313,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=45.129.187.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.13.213.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.13.37.0/24
+/ip firewall address-list add list=spamhaus_v4 address=45.13.44.0/22
 /ip firewall address-list add list=spamhaus_v4 address=45.133.246.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.133.73.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.135.193.0/24
@@ -1326,6 +1346,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=45.197.176.0/22
 /ip firewall address-list add list=spamhaus_v4 address=45.198.224.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.221.116.0/22
+/ip firewall address-list add list=spamhaus_v4 address=45.221.67.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.230.66.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.248.88.0/22
 /ip firewall address-list add list=spamhaus_v4 address=45.3.62.0/24
@@ -1352,6 +1373,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=45.93.20.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.94.31.0/24
 /ip firewall address-list add list=spamhaus_v4 address=45.95.82.0/24
+/ip firewall address-list add list=spamhaus_v4 address=45.95.84.0/22
 /ip firewall address-list add list=spamhaus_v4 address=46.151.182.0/23
 /ip firewall address-list add list=spamhaus_v4 address=46.173.240.0/20
 /ip firewall address-list add list=spamhaus_v4 address=46.174.204.0/22
@@ -1385,6 +1407,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=62.60.134.0/23
 /ip firewall address-list add list=spamhaus_v4 address=62.60.188.0/22
 /ip firewall address-list add list=spamhaus_v4 address=62.60.226.0/24
+/ip firewall address-list add list=spamhaus_v4 address=63.246.160.0/19
 /ip firewall address-list add list=spamhaus_v4 address=63.80.8.0/22
 /ip firewall address-list add list=spamhaus_v4 address=64.116.200.0/21
 /ip firewall address-list add list=spamhaus_v4 address=64.15.0.0/20
@@ -1545,6 +1568,10 @@
 /ip firewall address-list add list=spamhaus_v4 address=91.232.18.0/24
 /ip firewall address-list add list=spamhaus_v4 address=91.233.0.0/23
 /ip firewall address-list add list=spamhaus_v4 address=91.235.130.0/23
+/ip firewall address-list add list=spamhaus_v4 address=91.237.129.0/24
+/ip firewall address-list add list=spamhaus_v4 address=91.237.153.0/24
+/ip firewall address-list add list=spamhaus_v4 address=91.237.177.0/24
+/ip firewall address-list add list=spamhaus_v4 address=91.237.198.0/24
 /ip firewall address-list add list=spamhaus_v4 address=91.240.118.0/24
 /ip firewall address-list add list=spamhaus_v4 address=91.243.93.0/24
 /ip firewall address-list add list=spamhaus_v4 address=91.246.176.0/21
@@ -1585,6 +1612,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=94.26.38.0/24
 /ip firewall address-list add list=spamhaus_v4 address=94.26.88.0/24
 /ip firewall address-list add list=spamhaus_v4 address=94.74.164.0/24
+/ip firewall address-list add list=spamhaus_v4 address=95.129.80.0/21
 /ip firewall address-list add list=spamhaus_v4 address=95.155.168.0/22
 /ip firewall address-list add list=spamhaus_v4 address=95.155.174.0/23
 /ip firewall address-list add list=spamhaus_v4 address=95.164.131.0/24
