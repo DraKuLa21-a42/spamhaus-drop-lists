@@ -861,6 +861,8 @@ add spamhaus_v4 199.67.96.0/19
 add spamhaus_v4 199.71.192.0/20
 add spamhaus_v4 199.73.64.0/20
 add spamhaus_v4 199.84.16.0/20
+add spamhaus_v4 199.84.184.0/21
+add spamhaus_v4 199.84.192.0/20
 add spamhaus_v4 199.84.216.0/21
 add spamhaus_v4 199.84.224.0/21
 add spamhaus_v4 199.84.55.0/24
@@ -951,7 +953,6 @@ add spamhaus_v4 204.130.16.0/20
 add spamhaus_v4 204.130.195.0/24
 add spamhaus_v4 204.14.80.0/22
 add spamhaus_v4 204.140.104.0/21
-add spamhaus_v4 204.140.112.0/21
 add spamhaus_v4 204.140.120.0/22
 add spamhaus_v4 204.146.240.0/20
 add spamhaus_v4 204.147.240.0/20
@@ -1258,6 +1259,7 @@ add spamhaus_v4 31.56.19.0/24
 add spamhaus_v4 31.56.52.0/23
 add spamhaus_v4 31.57.184.0/23
 add spamhaus_v4 31.59.163.0/24
+add spamhaus_v4 31.76.118.0/24
 add spamhaus_v4 31.76.32.0/24
 add spamhaus_v4 36.0.128.0/17
 add spamhaus_v4 36.0.8.0/21
@@ -1403,6 +1405,7 @@ add spamhaus_v4 60.233.0.0/16
 add spamhaus_v4 61.11.224.0/19
 add spamhaus_v4 61.45.251.0/24
 add spamhaus_v4 62.204.41.0/24
+add spamhaus_v4 62.233.51.0/24
 add spamhaus_v4 62.60.130.0/23
 add spamhaus_v4 62.60.134.0/23
 add spamhaus_v4 62.60.188.0/22
