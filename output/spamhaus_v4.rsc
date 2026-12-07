@@ -1413,7 +1413,6 @@
 /ip firewall address-list add list=spamhaus_v4 address=63.80.8.0/22
 /ip firewall address-list add list=spamhaus_v4 address=64.116.200.0/21
 /ip firewall address-list add list=spamhaus_v4 address=64.15.0.0/20
-/ip firewall address-list add list=spamhaus_v4 address=64.204.37.0/24
 /ip firewall address-list add list=spamhaus_v4 address=64.205.156.0/22
 /ip firewall address-list add list=spamhaus_v4 address=64.205.164.0/22
 /ip firewall address-list add list=spamhaus_v4 address=64.205.172.0/22
