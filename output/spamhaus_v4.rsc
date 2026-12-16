@@ -49,7 +49,6 @@
 /ip firewall address-list add list=spamhaus_v4 address=103.155.236.0/24
 /ip firewall address-list add list=spamhaus_v4 address=103.155.92.0/23
 /ip firewall address-list add list=spamhaus_v4 address=103.157.75.0/24
-/ip firewall address-list add list=spamhaus_v4 address=103.163.50.0/23
 /ip firewall address-list add list=spamhaus_v4 address=103.171.236.0/23
 /ip firewall address-list add list=spamhaus_v4 address=103.171.86.0/24
 /ip firewall address-list add list=spamhaus_v4 address=103.173.40.0/24
@@ -245,7 +244,6 @@
 /ip firewall address-list add list=spamhaus_v4 address=137.59.60.0/22
 /ip firewall address-list add list=spamhaus_v4 address=137.72.0.0/16
 /ip firewall address-list add list=spamhaus_v4 address=138.125.0.0/16
-/ip firewall address-list add list=spamhaus_v4 address=138.185.116.0/22
 /ip firewall address-list add list=spamhaus_v4 address=138.219.172.0/22
 /ip firewall address-list add list=spamhaus_v4 address=138.226.236.0/23
 /ip firewall address-list add list=spamhaus_v4 address=138.241.0.0/16
@@ -388,7 +386,6 @@
 /ip firewall address-list add list=spamhaus_v4 address=168.151.145.0/24
 /ip firewall address-list add list=spamhaus_v4 address=168.151.146.0/23
 /ip firewall address-list add list=spamhaus_v4 address=168.151.148.0/22
-/ip firewall address-list add list=spamhaus_v4 address=168.151.152.0/22
 /ip firewall address-list add list=spamhaus_v4 address=168.151.157.0/24
 /ip firewall address-list add list=spamhaus_v4 address=168.151.158.0/23
 /ip firewall address-list add list=spamhaus_v4 address=168.151.160.0/20
@@ -1253,7 +1250,6 @@
 /ip firewall address-list add list=spamhaus_v4 address=31.222.236.0/24
 /ip firewall address-list add list=spamhaus_v4 address=31.40.204.0/24
 /ip firewall address-list add list=spamhaus_v4 address=31.43.185.0/24
-/ip firewall address-list add list=spamhaus_v4 address=31.56.19.0/24
 /ip firewall address-list add list=spamhaus_v4 address=31.56.52.0/23
 /ip firewall address-list add list=spamhaus_v4 address=31.57.184.0/23
 /ip firewall address-list add list=spamhaus_v4 address=31.59.163.0/24
