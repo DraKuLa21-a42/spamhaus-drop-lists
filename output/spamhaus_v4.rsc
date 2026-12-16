@@ -480,6 +480,7 @@
 /ip firewall address-list add list=spamhaus_v4 address=185.132.53.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.132.8.0/22
 /ip firewall address-list add list=spamhaus_v4 address=185.134.48.0/22
+/ip firewall address-list add list=spamhaus_v4 address=185.136.15.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.137.98.0/24
 /ip firewall address-list add list=spamhaus_v4 address=185.139.96.0/22
 /ip firewall address-list add list=spamhaus_v4 address=185.14.192.0/24
