@@ -63,6 +63,7 @@ add spamhaus_v6 2a0d:c700::/29
 add spamhaus_v6 2a0d:e7c7:ffff::/48
 add spamhaus_v6 2a0e:b107:1a10::/44
 add spamhaus_v6 2a0f:1580::/32
+add spamhaus_v6 2a0f:8a40::/29
 add spamhaus_v6 2a10:2f01:215::/48
 add spamhaus_v6 2a10:9700::/29
 add spamhaus_v6 2a11:2081::/32

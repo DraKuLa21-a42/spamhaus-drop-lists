@@ -638,6 +638,7 @@ add spamhaus_v4 193.26.115.0/24
 add spamhaus_v4 193.3.164.0/24
 add spamhaus_v4 193.30.144.0/20
 add spamhaus_v4 193.30.241.0/24
+add spamhaus_v4 193.31.6.0/24
 add spamhaus_v4 193.32.162.0/24
 add spamhaus_v4 193.32.66.0/23
 add spamhaus_v4 193.46.255.0/24
@@ -1249,6 +1250,7 @@ add spamhaus_v4 31.222.236.0/24
 add spamhaus_v4 31.40.204.0/24
 add spamhaus_v4 31.43.185.0/24
 add spamhaus_v4 31.56.52.0/23
+add spamhaus_v4 31.56.54.0/24
 add spamhaus_v4 31.57.184.0/23
 add spamhaus_v4 31.59.163.0/24
 add spamhaus_v4 31.76.32.0/24
